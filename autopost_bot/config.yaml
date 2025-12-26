@@ -1,0 +1,18 @@
+logging:
+  level: ERROR
+perplexity:
+  api_key: key
+  model: sonar-reasoning
+schedule:
+  times:
+  - 09:00
+  timezone: Europe/Moscow
+settings:
+  duplicate_check_days: 7
+  max_post_length: 10
+telegram:
+  admin_user_ids:
+  - 
+  - 
+  bot_token: token
+  channel_id: ''
